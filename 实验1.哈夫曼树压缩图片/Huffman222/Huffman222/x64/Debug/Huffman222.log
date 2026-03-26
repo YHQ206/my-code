@@ -1,0 +1,9 @@
+﻿  Compress.cpp
+D:\code\数据结构\数据结构与算法综合实验\实验1.哈夫曼树压缩图片\HuffmanSLN\HfmComprocessCpro\Compress.cpp(83,22): warning C4267: “+=”: 从“size_t”转换到“int”，可能丢失数据
+D:\code\数据结构\数据结构与算法综合实验\实验1.哈夫曼树压缩图片\HuffmanSLN\HfmComprocessCpro\Compress.cpp(61,6): warning C4101: “i”: 未引用的局部变量
+D:\code\数据结构\数据结构与算法综合实验\实验1.哈夫曼树压缩图片\HuffmanSLN\HfmComprocessCpro\Compress.cpp(183,10): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  Decompress.cpp
+  Huffman.cpp
+  Main.cpp
+  正在生成代码...
+  Huffman222.vcxproj -> D:\code\数据结构\数据结构与算法综合实验\实验1.哈夫曼树压缩图片\Huffman222\x64\Debug\Huffman222.exe

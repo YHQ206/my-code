@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HfmComprocessCpro\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Decompress.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HfmComprocessCpro\\Decompress.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Decompress.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HfmComprocessCpro\\Decompress.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Compress.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HfmComprocessCpro\\Compress.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Compress.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HfmComprocessCpro\\Compress.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Huffman.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HfmComprocessCpro\\Huffman.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Huffman.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:HfmComprocessCpro\\Huffman.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Decompress.h",
+              "DocumentMoniker": "D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Decompress.h",
+              "RelativeDocumentMoniker": "HfmComprocessCpro\\Decompress.h",
+              "ToolTip": "D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Decompress.h",
+              "RelativeToolTip": "HfmComprocessCpro\\Decompress.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-14T06:29:38.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Decompress.cpp",
+              "DocumentMoniker": "D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Decompress.cpp",
+              "RelativeDocumentMoniker": "HfmComprocessCpro\\Decompress.cpp",
+              "ToolTip": "D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Decompress.cpp",
+              "RelativeToolTip": "HfmComprocessCpro\\Decompress.cpp",
+              "ViewState": "AgIAACIAAAAAAAAAAAAcwB8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-14T06:19:45.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Compress.cpp",
+              "DocumentMoniker": "D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Compress.cpp",
+              "RelativeDocumentMoniker": "HfmComprocessCpro\\Compress.cpp",
+              "ToolTip": "D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Compress.cpp",
+              "RelativeToolTip": "HfmComprocessCpro\\Compress.cpp",
+              "ViewState": "AgIAACYAAAAAAAAAAAAswMgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-07T07:54:13.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Compress.h",
+              "DocumentMoniker": "D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Compress.h",
+              "RelativeDocumentMoniker": "HfmComprocessCpro\\Compress.h",
+              "ToolTip": "D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Compress.h",
+              "RelativeToolTip": "HfmComprocessCpro\\Compress.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-07T07:53:57.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Huffman.cpp",
+              "DocumentMoniker": "D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Huffman.cpp",
+              "RelativeDocumentMoniker": "HfmComprocessCpro\\Huffman.cpp",
+              "ToolTip": "D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Huffman.cpp",
+              "RelativeToolTip": "HfmComprocessCpro\\Huffman.cpp",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAF0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-07T06:37:10.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Huffman.h",
+              "DocumentMoniker": "D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Huffman.h",
+              "RelativeDocumentMoniker": "HfmComprocessCpro\\Huffman.h",
+              "ToolTip": "D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Huffman.h",
+              "RelativeToolTip": "HfmComprocessCpro\\Huffman.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-07T06:37:00.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Main.cpp",
+              "RelativeDocumentMoniker": "HfmComprocessCpro\\Main.cpp",
+              "ToolTip": "D:\\code\\\u6570\u636E\u7ED3\u6784\\\u6570\u636E\u7ED3\u6784\u4E0E\u7B97\u6CD5\u7EFC\u5408\u5B9E\u9A8C\\HuffmanSLN\\HfmComprocessCpro\\Main.cpp",
+              "RelativeToolTip": "HfmComprocessCpro\\Main.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-07T06:05:05.855Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
