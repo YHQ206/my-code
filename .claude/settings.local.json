@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where python *)",
+      "Bash(python3 *)",
+      "Bash(python *)",
+      "Bash(sort -k6,7)",
+      "Bash(cp \"D:/code/数据结构/数据结构与算法综合实验/llk_main.bmp\" \"C:/Users/ASUS/Downloads/LLKwithGraph/res/bg_main.bmp\")",
+      "Bash(cp \"D:/code/数据结构/数据结构与算法综合实验/实验3.连连看/LLK/LLK/theme/picture/fruit_bg.bmp\" \"C:/Users/ASUS/Downloads/LLKwithGraph/res/bg_basic.bmp\")",
+      "Bash(cp \"D:/code/数据结构/数据结构与算法综合实验/实验3.连连看/LLK/LLK/theme/picture/fruit_bg.bmp\" \"C:/Users/ASUS/Downloads/LLKwithGraph/res/bg_relax.bmp\")",
+      "Bash(cp \"D:/code/数据结构/数据结构与算法综合实验/实验3.连连看/LLK/LLK/theme/picture/fruit_bg.bmp\" \"C:/Users/ASUS/Downloads/LLKwithGraph/res/bg_level.bmp\")",
+      "Bash(xxd -l 54 /c/Users/ASUS/Downloads/LLKwithGraph/res/bg_main.bmp)",
+      "Bash(xxd -l 54 /c/Users/ASUS/Downloads/LLKwithGraph/res/bg_relax.bmp)",
+      "Bash(xxd -l 54 /c/Users/ASUS/Downloads/LLKwithGraph/res/bg_basic.bmp)",
+      "Bash(where MSBuild)",
+      "Bash(where msbuild *)",
+      "Read(//c/Program Files/Microsoft Visual Studio/**)",
+      "Read(//c/Program Files \\(x86\\)/Microsoft Visual Studio/**)",
+      "Skill(docx)",
+      "Bash(npm list *)",
+      "Bash(node generate_doc.js)",
+      "Bash(npm root *)",
+      "Bash(NODE_PATH=\"C:\\\\Users\\\\ASUS\\\\AppData\\\\Roaming\\\\npm\\\\node_modules\" node generate_doc.js)",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
