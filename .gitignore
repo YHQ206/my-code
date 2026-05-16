@@ -1,0 +1,28 @@
+## Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.aps
+*.sdf
+*.opensdf
+*.user
+*.suo
+ipch/
+*.db
+*.log
+*.tlog
+*.obj
+*.pdb
+*.idb
+*.ipdb
+*.iobj
+*.res
+*.ilk
+*.exp
+*.lastbuildstate
+*.manifest
+*.manifest.res
+*_manifest.rc
+## Claude Code
+.claude/
